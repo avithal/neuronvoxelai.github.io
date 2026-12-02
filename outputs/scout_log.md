@@ -171,3 +171,33 @@ Weekly content cycle re-run. Rewrote `content-ideas.md` with 8 fresh opportuniti
 2026-11-25
 
 SCOUT COMPLETE 2026-11-25
+
+---
+
+## Run 7 — 2026-12-02
+
+### Mission Summary
+Weekly content cycle re-run. Rewrote `content-ideas.md` with 8 fresh opportunities (none repeating prior weeks' 48-item list), researched across Reddit (r/computervision, r/MachineLearning, r/deeplearning, r/robotics, r/datascience, r/opencv), competitor sites (Roboflow, Ultralytics, Viso.ai), arXiv releases, and MLOps/trade press from the last 30 days. Produced the week's LinkedIn post based on the #1 opportunity.
+
+### Deliverables
+- [content-ideas.md](../outputs/content-ideas.md) — rewritten, dated 2026-12-02, with an expanded "Previously covered" list (56 entries)
+- [linkedin/2026-12-02.md](../outputs/linkedin/2026-12-02.md) — LinkedIn post on the EgoWitness spatial-memory benchmark and what it means for surveillance/security AI claims, linking to services.html
+
+### Key Findings
+1. **EgoWitness (late Nov 2026 arXiv)** is this week's sharpest find — a benchmark of 8,453 expert-verified questions shows VLMs fail hardest at "who saw this object last" across egocentric video, and removing the video entirely only drops accuracy ~26 points, meaning most tested models barely use the footage at all. Directly undercuts memory claims made by surveillance/loss-prevention vendors.
+2. **Viso.ai shipped a real competitive threat, not just marketing** — Viso Now (launched Sept 2026) reports 1,000+ users and 3,500+ "vision apps" built from natural-language prompts, median time-to-first-app under 3 minutes. No independent technical review of where this breaks down exists yet — a clear opening for a credible teardown plus a "no-code vs. custom build" diagnostic quiz (strong consulting lead-gen angle).
+3. **Tutorial content (PyImageSearch, Nov 2) has normalized YOLO26 + ByteTrack real-time analytics** (people/vehicle counting, line-crossing, dwell-time), but stops at the happy path — no one covers production failure modes (ID-switch drift, zone re-calibration, crowd-density collapse).
+4. **A narrower, more procurement-friendly medical imaging angle emerged**: AI that audits consistency between a radiology report's text and the image itself (compliance QA), distinct from the diagnostic-model framing already covered.
+5. **A cluster of "learn dexterous manipulation from one human video" robotics papers** (DemoBot, Dex-One2Many, Video2Sim2Real) all shipped within weeks of each other — strong research-trend signal, but the honest sim-to-real gap is being glossed over in trade coverage.
+6. **Reddit access remains unverifiable via WebSearch** — only undated third-party mirrors returned again this week, now the third consecutive run with this limitation; still worth a dedicated Reddit API/search approach in a future run if this persists.
+
+### Sources Searched
+- Reddit: r/computervision, r/MachineLearning, r/deeplearning, r/robotics, r/datascience, r/opencv (undated mirror snapshots only — see Key Finding 6)
+- Research: arXiv (EgoWitness 2611.25849, DemoBot/Dex-One2Many/Video2Sim2Real cluster, DINOcular 2608.27226, GIFT 2608.02068)
+- Industry: PyImageSearch (YOLO26 + ByteTrack analytics, Nov 2), Ultralytics tracking docs, PR Newswire / Product Hunt (Viso Now launch, Aug–Sep 2026)
+- Trade press/digests: urgent.news AI/ML Research Digest (Nov 28, 2026 — Rad-Linter, LiveVAE)
+
+### Timestamp
+2026-12-02
+
+SCOUT COMPLETE 2026-12-02

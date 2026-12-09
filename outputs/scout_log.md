@@ -201,3 +201,34 @@ Weekly content cycle re-run. Rewrote `content-ideas.md` with 8 fresh opportuniti
 2026-12-02
 
 SCOUT COMPLETE 2026-12-02
+
+---
+
+## Run 8 — 2026-12-09
+
+### Mission Summary
+Weekly content cycle re-run. Rewrote `content-ideas.md` with 8 fresh opportunities (none repeating prior weeks' 56-item list), researched across Reddit (r/computervision, r/MachineLearning, r/deeplearning, r/robotics, r/datascience, r/opencv), Ultralytics/NVIDIA press releases, arXiv/Hugging Face robotics releases, and retail/automotive trade press from the last 30 days. Produced the week's LinkedIn post based on the #1 opportunity.
+
+### Deliverables
+- [content-ideas.md](../outputs/content-ideas.md) — rewritten, dated 2026-12-09, with an expanded "Previously covered" list (64 entries)
+- [linkedin/2026-12-09.md](../outputs/linkedin/2026-12-09.md) — LinkedIn post on Ultralytics launching its own VLM and self-benchmarking it on its own UL37 leaderboard, linking to services.html
+
+### Key Findings
+1. **Ultralytics launched its own vision-language detection models (2B/4B) this month**, claiming up to 12x faster inference than Gemini/Claude/ChatGPT-class models, benchmarked on UL37 — the same leaderboard Ultralytics itself designed and maintains. No independent scrutiny of the self-graded claim exists yet — the sharpest, most actionable find this week.
+2. **A persistent r/computervision complaint about YOLO's rotation/angle sensitivity keeps resurfacing** with each new release, and no tutorial has connected the root cause (anchor/grid assumptions, training-angle bias) to concrete fixes.
+3. **NVIDIA's Nemotron 3.5 Bolt "fits in 24GB" claim quietly excludes the 1.68GB vision encoder/projector from that headline number**, per third-party technical reporting — a software-quantization version of the spec-sheet-is-lying problem, distinct from the hardware TOPS angle covered in a prior run.
+4. **A fresh VLA research wave landed in November**: NEO-VLA strips the vision encoder out of the VLA stack entirely; ScaleVLA claims a 552B-backbone robot model beats a 2B baseline after just 10 demonstrations (unverified against primary source); WALL-OSS-1.0 (X Square Robot, Nov 23) reports 55.1% zero-shot success across 312 real-robot tasks.
+5. **PixelArena (recirculating Dec 2026 coverage)** shows Gemini 3 Pro Image doing emergent, zero-shot pixel-precision semantic mask generation — a generative model encroaching on dedicated segmentation-model territory.
+6. **Walmart's planned smart-shelf rollout across all Walmart Express stores in Mexico by end of 2026**, alongside Seeing Machines' in-cabin sensing platform, signals multi-site CV deployment at national scale is now a live enterprise pattern with almost no engineering-level coverage of the operational playbook.
+7. **Reddit access remains unverifiable via WebSearch** — only undated third-party mirrors returned again this week, now a fourth consecutive run with this limitation.
+
+### Sources Searched
+- Reddit: r/computervision, r/MachineLearning, r/deeplearning, r/robotics, r/datascience, r/opencv (undated mirror snapshots only — see Key Finding 7)
+- Industry: Business Wire / Ultralytics blog (Ultralytics VLM launch, UL37 benchmark numbers), NVIDIA blog + magica.com (Nemotron 3.5 Bolt 24GB claim scrutiny), Viso.ai blog/trends
+- Research: arXiv (PixelArena 2512.16303, NEO-VLA, ScaleVLA coverage), Hugging Face (NEO-VLA model card), X Square Robot (WALL-OSS-1.0 release)
+- Trade press: letsdatascience.com/emergent.sh (ScaleVLA, WALL-OSS-1.0 coverage), retail/automotive press (Walmart Mexico smart-shelf rollout, Seeing Machines CES in-cabin platform)
+
+### Timestamp
+2026-12-09
+
+SCOUT COMPLETE 2026-12-09

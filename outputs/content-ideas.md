@@ -1,88 +1,70 @@
 # Top 8 Content Opportunities for NeuronVoxel AI
 
-## 2026-12-02
+## 2026-12-09
 
-> Ranked by composite score (Audience × Purchase Intent × Content Gap × Quiz/Lead Magnet Potential, each 1-5). Research conducted across Reddit (r/computervision, r/MachineLearning, r/deeplearning, r/robotics, r/datascience, r/opencv), arXiv/HuggingFace releases, competitor blogs (Roboflow, Ultralytics, Viso.ai), MLOps/engineering trade press, and YouTube/tutorial-ecosystem signals from the last 30 days (Nov 2 – Dec 2, 2026). Cross-checked against this file's prior runs (2026-06-29 through 2026-11-25) — all eight ideas below are new; see "Previously covered" for the full no-repeat list. Note: as in prior weeks, live Reddit access returned only undated third-party mirrors, not confirmed date-stamped threads — traction claims below lean on dated arXiv/vendor/press sources, and any Reddit-sourced claim should be read with that caveat.
+> Ranked by composite score (Audience × Purchase Intent × Content Gap × Quiz/Lead Magnet Potential, each 1-5). Research conducted across Reddit (r/computervision, r/MachineLearning, r/deeplearning, r/robotics, r/datascience, r/opencv), vendor press releases and blogs (Ultralytics, NVIDIA, Roboflow, Viso.ai), arXiv releases, and robotics/VLA trade coverage from the last 30 days (Nov 9 – Dec 9, 2026). Cross-checked against this file's prior runs (2026-06-29 through 2026-12-02) — all eight ideas below are new; see "Previously covered" for the full no-repeat list. As in recent weeks, live Reddit access returned only undated third-party mirrors rather than confirmed date-stamped threads — Reddit-sourced items below are flagged with that caveat.
 
 ---
 
-### 1. 🏆 A New Benchmark Shows VLMs Can't Remember Who Saw What Last — and That's Exactly What Surveillance AI Is Sold On
+### 1. 🏆 The Company That Built the Leaderboard Just Put Its Own Model at #1 On It
 
-**Angle:** EgoWitness (arXiv, late Nov 2026) is a new benchmark of 8,453 expert-verified questions testing whether vision-language models can track object and room identity across days and multiple people in egocentric video. The hardest question type for every model tested: "who saw this object last." Removing the video entirely only drops accuracy by ~26 points — meaning most of these models are already guessing from priors, not actually watching. This lands directly on the capability retail loss-prevention, warehouse, and access-control vendors imply their AI already has. Nobody has translated this benchmark into "here's what to actually test before you trust a vision system's memory claims."
+**Angle:** Ultralytics — the company behind YOLO and the UL37 VLM auto-annotation leaderboard everyone in the space now cites (including last month's cost-per-label coverage) — just launched "Ultralytics VLM," its own vision-language detection models (2B and 4B), claiming up to 12x faster inference than Gemini, Claude, and ChatGPT-class frontier models. Per Ultralytics' own numbers, the 2B model runs in 0.3s at 0.435 mAP50 and the 4B model in 0.4s at 0.460 mAP50 on UL37 — the same benchmark Ultralytics designed and maintains. Nobody has written the obvious, overdue piece: what does it mean when the referee enters the race, and how do you evaluate a vendor's model on a vendor's own leaderboard without just taking their word for it.
 
-**Source:** arxiv.org/pdf/2611.25849 ("EgoWitness: Benchmarking Instance-Level Spatial Memory and Reasoning in Egocentric Video Streams"); related benchmarks SAW-Bench and EgoMemReason (same research wave, Nov 2026).
+**Source:** Business Wire, "Ultralytics Launches Its Own Vision-Language Models Offering Object Detection at a Speed VLMs Have Never Reached" (Dec 2026); ultralytics.com/blog (Ultralytics VLM 2B/4B benchmark numbers, UL37 leaderboard).
 
 | Score | Rating |
 |-------|--------|
-| Audience Size | ⭐⭐⭐⭐ |
+| Audience Size | ⭐⭐⭐⭐⭐ |
 | Purchase Intent | ⭐⭐⭐⭐⭐ |
 | Content Gap | ⭐⭐⭐⭐⭐ |
 | Quiz/Lead Magnet | ⭐⭐⭐⭐ |
-| **Composite** | **18/20** |
+| **Composite** | **19/20** |
 
-**Recommended Format:** Blog post ("What Your Surveillance AI's Memory Can't Actually Do") + "Would Your Vision System Pass the Spatial-Memory Test?" lead-gen quiz, framed around loss-prevention/access-control buyers
+**Recommended Format:** Blog post ("When the Benchmark-Maker Enters the Benchmark") doing independent-minded scrutiny of the self-graded claim + "Which Detection Stack Actually Fits Your Deployment" diagnostic quiz (strong consulting lead-gen angle)
 
 ---
 
-### 2. A Competitor Just Shipped "Describe It, Get a Vision App in 3 Minutes" — Here's What That Promise Quietly Skips
+### 2. Reddit's Oldest Complaint About YOLO Just Resurfaced — and Nobody's Fixed It With a Real Answer
 
-**Angle:** Viso.ai's new product, Viso Now, launched publicly in Sept 2026 and has since reported 1,000+ users building 3,500+ "vision applications" from plain-language prompts, median time-to-first-app under 3 minutes. It's a direct, well-funded bet that natural-language orchestration over pre-trained models replaces custom CV engineering for most use cases. No independent, technically-literate review exists yet of where that actually holds up (single-camera, well-lit, common-object use cases) versus where it quietly fails (multi-camera re-identification, edge deployment constraints, domain-shifted data, regulatory audit trails) — exactly the gap a consultancy with deployed systems can speak to credibly.
+**Angle:** A recurring r/computervision thread pattern asks why YOLO-family detectors still fall apart on rotated or off-angle objects despite years of architectural progress — the same frustration keeps resurfacing with each new YOLO release. The honest answer is a mix of anchor/grid assumptions baked into the detection head, training-data angle bias, and augmentation strategies most tutorials skip (rotation-aware augmentation, angle-binned loss terms) rather than a fundamental model limitation. This is a distinct, practitioner-level angle from this project's prior oriented-bounding-box annotation-format piece — this one is about why detectors fail on angle, not how to label for it.
 
-**Source:** prnewswire.com, "Rapid Market Adoption of Viso Now Signals a Fundamental Shift…" (Aug 27, 2026); producthunt.com/p/viso-now (Sept 10, 2026 launch).
+**Source:** Reddit r/computervision community discussion pattern (undated mirror snapshot, flagged as lower-confidence per this week's access limits); cross-referenced against Ultralytics/Roboflow augmentation documentation on rotation robustness.
 
 | Score | Rating |
 |-------|--------|
 | Audience Size | ⭐⭐⭐⭐ |
-| Purchase Intent | ⭐⭐⭐⭐⭐ |
-| Content Gap | ⭐⭐⭐⭐⭐ |
-| Quiz/Lead Magnet | ⭐⭐⭐⭐ |
-| **Composite** | **18/20** |
-
-**Recommended Format:** Practitioner teardown blog post ("What 'Build a Vision App in 3 Minutes' Doesn't Tell You") + "No-Code or Custom Build? Diagnose Your CV Project" quiz (strong lead magnet — directly pre-qualifies consulting leads)
-
----
-
-### 3. Everyone's Tutorial Shows YOLO26 + ByteTrack Counting People. Nobody Shows What Breaks It in Week Two.
-
-**Angle:** PyImageSearch published a hands-on YOLO26 + ByteTrack real-time analytics tutorial (Nov 2, 2026) covering people/vehicle counting with line-crossing and dwell-time logic, and a third-party `yolo26-analytics` package has emerged to productize zones/counting/dwell-time from YAML config. This tutorial wave teaches the happy path. It doesn't cover what actually degrades these pipelines in production: ID-switch drift under occlusion, re-calibrating zones when a camera gets bumped or replaced, and counting accuracy collapsing in crowd density the demo footage never shows. A practitioner piece on "the maintenance tax" of tracking-based analytics is the natural follow-up nobody's written.
-
-**Source:** pyimagesearch.com (Nov 2, 2026, YOLO26 + ByteTrack real-time analytics pipeline); pypi.org/project/yolo26-analytics; docs.ultralytics.com/modes/track (tracker comparison: ByteTrack, OC-SORT, TrackTrack).
-
-| Score | Rating |
-|-------|--------|
-| Audience Size | ⭐⭐⭐⭐ |
-| Purchase Intent | ⭐⭐⭐⭐ |
+| Purchase Intent | ⭐⭐⭐ |
 | Content Gap | ⭐⭐⭐⭐ |
 | Quiz/Lead Magnet | ⭐⭐⭐ |
-| **Composite** | **15/20** |
+| **Composite** | **14/20** |
 
-**Recommended Format:** Practitioner guide (blog post) with a "tracker failure mode" comparison table + "Which Tracker Actually Fits Your Camera Setup" quiz
+**Recommended Format:** Practitioner guide (blog post) on rotation robustness root causes and fixes + "Is Your Detector Actually Rotation-Robust?" quiz
 
 ---
 
-### 4. Radiology AI Is Quietly Moving From "Find the Tumor" to "Catch the Report That Contradicts the Image"
+### 3. NVIDIA Says Its New Model Fits in 24GB. The Fine Print Says the Part That Sees Doesn't Count.
 
-**Angle:** A Nov 2026 research model (reported as "Rad-Linter" in trade coverage) claims 98.5% accuracy detecting inconsistencies between a chest X-ray and its own written radiology report — a QA/compliance layer, not a diagnostic one. This is a narrower, more procurement-friendly angle than the general "medical imaging AI" piece already covered: it's about auditing human-AI documentation consistency for liability/compliance teams, not training a new diagnostic model, which lowers the regulatory bar and sales-cycle friction considerably.
+**Angle:** NVIDIA's Nemotron 3.5 Bolt (74B-A9B MoE, released Oct 2026) is marketed as fitting in 24GB via native 2-bit quantization for local/edge agentic deployment. But third-party technical reporting notes the vision encoder and projector (1.68GB) are reported separately and explicitly excluded from that 24GB headline figure — meaning the "24GB" number is a text-only deployment estimate, not the full multimodal footprint a CV/robotics team would actually need to run. This is the software-quantization-claim version of the "spec sheet is lying" problem, distinct from the hardware TOPS story already covered — a sharp, timely explainer for anyone sizing hardware off a vendor's headline number.
 
-**Source:** urgent.news, "AI/ML Research Digest — Nov 28, 2026" (Rad-Linter, chest X-ray report-consistency checking).
+**Source:** blogs.nvidia.com, "NVIDIA Expands Nemotron Family With Highest Efficiency Super VL and Bolt Models" (Oct 2026); magica.com, "NVIDIA releases Nemotron 3.5 Bolt with limits to its 24GB target."
 
 | Score | Rating |
 |-------|--------|
 | Audience Size | ⭐⭐⭐ |
-| Purchase Intent | ⭐⭐⭐⭐⭐ |
+| Purchase Intent | ⭐⭐⭐⭐ |
 | Content Gap | ⭐⭐⭐⭐ |
 | Quiz/Lead Magnet | ⭐⭐ |
-| **Composite** | **14/20** |
+| **Composite** | **13/20** |
 
-**Recommended Format:** Short case-study/commentary blog post aimed at healthcare compliance & imaging-ops buyers
+**Recommended Format:** Short technical explainer blog post ("Read the Memory Footprint Footnote Before You Buy")
 
 ---
 
-### 5. Robots Are Learning Dexterous Tasks From a Single Phone Video — the Catch Nobody's Pricing In
+### 4. A Robot Model Just Deleted the Vision Encoder. Should Yours?
 
-**Angle:** A cluster of Nov 2026 papers (DemoBot from ByteDance Seed, Dex-One2Many, Video2Sim2Real) all claim to teach bimanual/dexterous robot manipulation from a single unannotated human demonstration video, reconstructing hand-object motion and retargeting it via simulation + RL. The pitch ("one video, no annotation") is seductive for robotics teams evaluating data-collection cost, but every one of these reports a simulation-to-real gap that trade coverage glosses over. A grounded explainer of what "learns from one video" actually requires downstream (sim setup, RL fine-tuning, real-world validation hours) is the honest version nobody selling this will write.
+**Angle:** NEO-VLA, posted to arXiv/Hugging Face in early November 2026, strips out the separately pretrained vision encoder that nearly every vision-language-action model relies on, running a compact 2B-parameter backbone directly on raw visual input for robot control. If it holds up, it's a direct challenge to the "bigger frozen vision backbone is always better" assumption that's shaped VLA architecture for two years — and a question CV teams evaluating VLA stacks haven't had reason to ask until now.
 
-**Source:** arxiv.org/html/2510.08475 (DexMan); arxiv.org/pdf/2610.12470 (Dex-One2Many); arxiv.org/abs/2606.08828 (Video2Sim2Real) — all Nov 2026 trade/aggregator coverage.
+**Source:** Hugging Face model card and arXiv preprint for NEO-VLA (Nov 5, 2026); trade coverage via emergent.sh.
 
 | Score | Rating |
 |-------|--------|
@@ -92,15 +74,15 @@
 | Quiz/Lead Magnet | ⭐⭐ |
 | **Composite** | **12/20** |
 
-**Recommended Format:** Technical explainer blog post, framed for robotics teams evaluating "one-shot" imitation-learning vendors
+**Recommended Format:** Technical explainer blog post for robotics/perception teams evaluating VLA architecture choices
 
 ---
 
-### 6. Video Models Just Got a Free 5x Speedup — and It's an Encoder Swap, Not a New Architecture
+### 5. A 552-Billion-Parameter Robot Brain Claims It Only Needed 10 Demonstrations. Show the Eval.
 
-**Angle:** LiveVAE, a streaming video autoencoder reported in late-Nov 2026 research roundups, claims over 5x faster encode/decode versus standard video VAEs with no quality loss — relevant to anyone running video-generation or video-foundation-model pipelines at the edge, where encode/decode latency is often the actual bottleneck, not the detector. Underexplored angle: what this means specifically for real-time edge video pipelines (not just generative video), where NeuronVoxel already operates.
+**Angle:** ScaleVLA, reported mid-November 2026, connects a 552B DeepSeek backbone to a trainable action-diffusion head and claims it outperforms a 2B-parameter baseline after training on just 10 demonstrations. That's an extraordinary data-efficiency claim riding on secondary trade coverage rather than a verified primary readout — exactly the kind of number that will get repeated in procurement conversations this quarter without anyone checking the eval protocol, task diversity, or whether "10 demonstrations" hides a much larger pretraining corpus.
 
-**Source:** urgent.news, "AI/ML Research Digest — Nov 28, 2026" (LiveVAE streaming video autoencoder).
+**Source:** letsdatascience.com / emergent.sh coverage of ScaleVLA (Nov 16–17, 2026); arXiv preprint (unverified at time of writing).
 
 | Score | Rating |
 |-------|--------|
@@ -108,17 +90,35 @@
 | Purchase Intent | ⭐⭐⭐ |
 | Content Gap | ⭐⭐⭐⭐ |
 | Quiz/Lead Magnet | ⭐⭐ |
-| **Composite** | **11/20** |
+| **Composite** | **12/20** |
 
-**Recommended Format:** Short technical explainer blog post, edge-deployment angle
+**Recommended Format:** Skeptical commentary blog post ("Before You Cite the '10 Demonstrations' Number, Read the Eval Protocol")
 
 ---
 
-### 7. Foundation Models Are Starting to Bake Depth In at the Token Level — Not Just as an Extra Input
+### 6. Generative Image Models Are Starting to Do Segmentation's Job — and They're Weirdly Good at It
 
-**Angle:** DINOcular (arXiv, Aug 2026) embeds depth information directly at the token-position level of a vision foundation model rather than feeding depth maps in as a side channel, trained self-supervised on generated depth data. This is a step beyond the Gaussian-splatting/3D-reconstruction coverage already run — it's about how the backbone itself represents geometry, which matters for teams deciding whether to adopt depth-aware foundation models versus bolting a depth estimator onto an RGB pipeline.
+**Angle:** PixelArena, a benchmark from Nanyang Technological University (arXiv, revised Jan 2026, recirculating in Dec 2026 coverage), tests "pixel-precision visual intelligence" — fine-grained semantic mask generation — in image-generation models rather than dedicated segmentation models. The standout finding: Gemini 3 Pro Image shows emergent zero-shot semantic-mask generation quality that rivals purpose-built segmentation approaches, something general-purpose generative models weren't designed or marketed to do. For CV teams who've treated "segmentation model" and "image generator" as separate tool categories, this is an early signal that line is blurring.
 
-**Source:** arxiv.org/abs/2608.27226 (DINOcular, Aug 2026); context from GIFT (arxiv.org/abs/2608.02068) on geometry-invariant depth training.
+**Source:** arXiv 2512.16303, "PixelArena: A Benchmark for Pixel-Precision Visual Intelligence."
+
+| Score | Rating |
+|-------|--------|
+| Audience Size | ⭐⭐⭐ |
+| Purchase Intent | ⭐⭐⭐ |
+| Content Gap | ⭐⭐⭐⭐ |
+| Quiz/Lead Magnet | ⭐⭐ |
+| **Composite** | **12/20** |
+
+**Recommended Format:** Short technical explainer blog post for teams evaluating segmentation vs. generative-model approaches
+
+---
+
+### 7. A Real Robot Just Cleared 312 Tasks Zero-Shot — Here's the Number That Actually Matters
+
+**Angle:** WALL-OSS-1.0, released Nov 23, 2026 by X Square Robot, reports a 55.1% zero-shot success rate across 312 distinct real-robot tasks, combining visual perception, language understanding, and action in one pretraining framework. Most VLA coverage leads with the model architecture; almost none translates "55.1% zero-shot across 312 tasks" into what that failure rate actually means for anyone trying to deploy a general-purpose manipulation stack today versus a narrow, task-specific one.
+
+**Source:** X Square Robot release materials and trade coverage (Nov 23, 2026).
 
 | Score | Rating |
 |-------|--------|
@@ -126,27 +126,27 @@
 | Purchase Intent | ⭐⭐⭐ |
 | Content Gap | ⭐⭐⭐ |
 | Quiz/Lead Magnet | ⭐⭐ |
-| **Composite** | **10/20** |
+| **Composite** | **11/20** |
 
-**Recommended Format:** Short technical explainer blog post for teams evaluating depth-aware backbones
+**Recommended Format:** Short technical commentary blog post, framed for robotics teams deciding general-purpose vs. narrow deployment
 
 ---
 
-### 8. The "Why Doesn't Anyone Use Deformable Convolutions Anymore" Question Keeps Resurfacing — and the Real Answer Is a Buying Decision
+### 8. Retail Just Proved Smart-Shelf Vision at National Scale — and Nobody's Writing the Integration Playbook
 
-**Angle:** A recurring discussion pattern on r/computervision asks why deformable convolutions (strong on geometric robustness) lost out to plain attention-based and standard-conv architectures in practice, despite solid benchmark results historically. The honest answer is mostly about tooling/export support (ONNX/TensorRT compatibility, kernel support on edge accelerators) rather than accuracy — a classic "benchmark-vs-deployability" story that doubles as an architecture-selection guide for teams about to commit to a backbone.
+**Angle:** Walmart's plan to fit every Walmart Express store in Mexico with smart-shelf vision tech by end of 2026, alongside Seeing Machines' unified 3D in-cabin sensing platform push, signals that large-scale, multi-site CV deployment (not pilot-scale) is now a live enterprise pattern in both retail and automotive. Nearly all current coverage is business-press ("retailer adopts AI") rather than engineering coverage of what actually makes a few hundred simultaneous camera deployments operationally survivable — fleet rollout sequencing, per-site calibration drift, and monitoring at that scale.
 
-**Source:** Reddit r/computervision community discussion pattern (undated mirror snapshot, flagged as lower-confidence per this week's access limits); cross-referenced against general ONNX/TensorRT op-support documentation.
+**Source:** Retail/business trade press on Walmart Mexico smart-shelf rollout (2026); Seeing Machines CES 2026 in-cabin sensing platform coverage.
 
 | Score | Rating |
 |-------|--------|
 | Audience Size | ⭐⭐⭐ |
-| Purchase Intent | ⭐⭐ |
+| Purchase Intent | ⭐⭐⭐⭐ |
 | Content Gap | ⭐⭐⭐ |
 | Quiz/Lead Magnet | ⭐⭐ |
-| **Composite** | **10/20** |
+| **Composite** | **12/20** |
 
-**Recommended Format:** Short technical explainer / FAQ-style blog post
+**Recommended Format:** Case-study-style blog post aimed at retail/automotive engineering leads evaluating multi-site rollout
 
 ---
 
@@ -154,10 +154,10 @@
 
 | Competitor | What They Do Well | What They Miss |
 |---|---|---|
-| **Viso.ai** | Shipped a genuinely novel product move (Viso Now — natural-language vision app builder) with real adoption numbers (1,000+ users, 3,500+ apps) | Zero independent scrutiny of where the "3-minute app" promise breaks down in production — pure opportunity for a credible third-party teardown |
-| **Roboflow** | Fast, concrete integration tutorials; honest hedging on YOLO27 hype | Still no content on tracking-pipeline production failure modes, despite owning the tracker docs |
-| **Ultralytics / PyImageSearch ecosystem** | Strong hands-on tutorials (YOLO26 + ByteTrack analytics, Nov 2) | Tutorials stop at the happy path — no coverage of drift, re-calibration, or crowd-density failure in deployed tracking analytics |
-| **NeuronVoxel (Opportunity)** | Deployed-systems credibility on exactly the gaps above: production tracking maintenance, custom-vs-no-code decision framing, edge pipeline latency | Untapped: a public "no-code vs. custom build" diagnostic (strong lead magnet), a spatial-memory benchmark explainer tied to loss-prevention/security buyers |
+| **Ultralytics** | Shipped a genuinely disruptive product move (its own VLM, 2B/4B, benchmarked on its own UL37 leaderboard) | Zero independent scrutiny of grading its own homework — the clearest opening this month for a credible third-party read |
+| **Roboflow** | Strong open-vocabulary/zero-shot detection tutorial coverage | Still hasn't addressed the "vendor benchmarks its own model" dynamic now playing out industry-wide |
+| **Viso.ai** | Active 2026 trend content, steady press cadence on Viso Now adoption | No engineering-level coverage of multi-site/fleet retail or automotive deployment patterns (Walmart/Seeing Machines-scale) |
+| **NeuronVoxel (Opportunity)** | Deployed-systems credibility to independently evaluate vendor claims (Ultralytics VLM, Nemotron sizing) and to speak to real fleet-scale deployment | Untapped: a vendor-neutral "detection stack fit" diagnostic quiz, a skeptical eval-protocol commentary franchise for robotics claims |
 
 ---
 
@@ -228,6 +228,17 @@
 55. Foundation Models Are Starting to Bake Depth In at the Token Level (DINOcular)
 56. The "Why Doesn't Anyone Use Deformable Convolutions Anymore" Question Keeps Resurfacing
 
+*From the 2026-12-09 run:*
+
+57. The Company That Built the Leaderboard Just Put Its Own Model at #1 On It (Ultralytics VLM self-benchmarked on UL37)
+58. Reddit's Oldest Complaint About YOLO Just Resurfaced — Rotation/Angle Sensitivity Root Causes
+59. NVIDIA Says Its New Model Fits in 24GB. The Fine Print Says the Part That Sees Doesn't Count. (Nemotron 3.5 Bolt)
+60. A Robot Model Just Deleted the Vision Encoder. Should Yours? (NEO-VLA)
+61. A 552-Billion-Parameter Robot Brain Claims It Only Needed 10 Demonstrations. Show the Eval. (ScaleVLA)
+62. Generative Image Models Are Starting to Do Segmentation's Job (PixelArena / Gemini 3 Pro Image)
+63. A Real Robot Just Cleared 312 Tasks Zero-Shot — Here's the Number That Actually Matters (WALL-OSS-1.0)
+64. Retail Just Proved Smart-Shelf Vision at National Scale (Walmart Mexico / Seeing Machines)
+
 ---
 
-*Research conducted: 2026-12-02 | Sources: Reddit (r/computervision, r/MachineLearning, r/deeplearning, r/robotics, r/datascience, r/opencv — only undated mirror snapshots returned again this week, flagged as a recurring research-access gap), arXiv (EgoWitness 2611.25849, DemoBot/Dex-One2Many/Video2Sim2Real dexterous-manipulation cluster, DINOcular 2608.27226, GIFT 2608.02068), PyImageSearch (YOLO26 + ByteTrack real-time analytics, Nov 2, 2026), Ultralytics tracking docs, PR Newswire / Product Hunt (Viso Now launch and adoption numbers, Aug–Sep 2026), urgent.news AI/ML Research Digest (Nov 28, 2026 — Rad-Linter, LiveVAE)*
+*Research conducted: 2026-12-09 | Sources: Reddit (r/computervision, r/MachineLearning, r/deeplearning, r/robotics, r/datascience, r/opencv — undated mirror snapshots only, recurring research-access caveat), Ultralytics (Business Wire VLM launch release, UL37 leaderboard blog numbers), NVIDIA (Nemotron 3.5 Bolt blog + third-party technical scrutiny via magica.com), arXiv (PixelArena 2512.16303, NEO-VLA, ScaleVLA coverage), X Square Robot (WALL-OSS-1.0 release, Nov 23), retail/automotive trade press (Walmart Mexico smart-shelf rollout, Seeing Machines CES in-cabin platform)*

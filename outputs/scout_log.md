@@ -232,3 +232,34 @@ Weekly content cycle re-run. Rewrote `content-ideas.md` with 8 fresh opportuniti
 2026-12-09
 
 SCOUT COMPLETE 2026-12-09
+
+---
+
+## Run 9 — 2026-12-16
+
+### Mission Summary
+Weekly content cycle re-run. Rewrote `content-ideas.md` with 8 fresh opportunities (none repeating prior weeks' 64-item list), researched across Reddit (r/computervision, r/MachineLearning, r/deeplearning, r/robotics, r/datascience, r/opencv), Roboflow's live Vision Evals leaderboard, Ai2/Meta/NVIDIA releases, and arXiv from the last 30 days. Produced the week's LinkedIn post based on the #1 opportunity.
+
+### Deliverables
+- [content-ideas.md](../outputs/content-ideas.md) — rewritten, dated 2026-12-16, with an expanded "Previously covered" list (72 entries)
+- [linkedin/2026-12-16.md](../outputs/linkedin/2026-12-16.md) — LinkedIn post on the open-vs-closed VLM gap on vision tasks (Roboflow Vision Evals), linking to services.html
+
+### Key Findings
+1. **Roboflow's live Vision Evals leaderboard (updated through Dec 14, 2026) shows a durable ~20-point gap between the best closed model (Gemini 4 Carbon, 89.4% avg) and the best open-weight model (Qwen3.8 27B, 69.5%)** on real vision tasks — directly contradicting the "open source caught up to frontier AI" narrative that holds for text LLMs this year. This is the sharpest, most actionable find this week and distinct from last week's self-benchmarking critique.
+2. **Ai2's Molmo 3 (Dec 3, 2026)**, a 4B/8B open VLM built for 3D spatial reasoning, reportedly beats Gemini 4 Argon on Ai2's own Depth-Eval (83.0 vs 62.0) — a narrow, task-specific open-model win that nuances finding #1: aggregate open-vs-closed gap is real, but specialized small models can still leapfrog generalists on narrow spatial tasks.
+3. **A Dec 13, 2026 revision of the SaliLLM paper** finds MLLMs now localize salient objects well but still produce imprecise ("incomplete spatial closure") segmentation masks — a sleeper risk for teams replacing dedicated segmentation models with general MLLMs.
+4. **NVIDIA's Isaac Halos safety architecture (announced GTC Berlin, Dec 5, 2026)** is being adopted by five robotics companies (Agile Robots, Agility, Dexory, FORT Robotics, KION) — all coverage is platform/chip-focused; none addresses what a shared safety architecture demands from the perception/camera layer specifically.
+5. **Meta's Fuxi (Dec 2, 2026, Apache-2.0)** unifies image generation, editing, and understanding in one network — raising an underexamined risk for synthetic-data pipelines that use separate models to generate and QA training images.
+6. **RF-DETR vs. YOLO edge-deployment tradeoffs are now openly documented** (Exxact, Roboflow's own comparison): RF-DETR trains slower, needs more training memory, and loses to YOLO on CPU-only/compute-starved edge hardware — a concrete migration-cost story for teams mid-swap.
+7. **Reddit access remains unverifiable via WebSearch** — only undated third-party mirrors returned again this week, now a fifth consecutive run with this limitation.
+
+### Sources Searched
+- Reddit: r/computervision, r/MachineLearning, r/deeplearning, r/robotics, r/datascience, r/opencv (undated mirror snapshots only — see Key Finding 7)
+- Industry: Roboflow (playground.roboflow.com/evals and /ranking/object-detection live leaderboards, December 2026 changelog, RF-DETR vs. Alternatives), NVIDIA (Isaac Halos/GTC Berlin Dec 5, Omniverse/RobotStudio HyperReality), Ai2 (Molmo 3 release and coverage via Unite.AI/Let's Data Science/Crypto Briefing), Meta (Fuxi release coverage)
+- Research: arXiv (SaliLLM 2607.29222, revised Dec 13, 2026)
+- Trade press: Exxact Corp (RF-DETR vs. YOLO), GCN (NVIDIA Isaac robotics platform expansion)
+
+### Timestamp
+2026-12-16
+
+SCOUT COMPLETE 2026-12-16

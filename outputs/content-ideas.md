@@ -1,16 +1,16 @@
 # Top 8 Content Opportunities for NeuronVoxel AI
 
-## 2026-12-16
+## 2026-12-23
 
-> Ranked by composite score (Audience × Purchase Intent × Content Gap × Quiz/Lead Magnet Potential, each 1-5). Research conducted across Reddit (r/computervision, r/MachineLearning, r/deeplearning, r/robotics, r/datascience, r/opencv), vendor leaderboards and blogs (Roboflow Vision Evals, Ultralytics, NVIDIA, Ai2), arXiv releases, and robotics/manufacturing trade coverage from the last 30 days (Nov 16 – Dec 16, 2026). Cross-checked against this file's prior runs (2026-06-29 through 2026-12-09) — all eight ideas below are new; see "Previously covered" for the full no-repeat list. As in the last several runs, live Reddit access via WebSearch returned only undated third-party mirror snapshots rather than confirmed date-stamped threads — this is now the fifth consecutive run with that limitation, flagged below and worth a dedicated Reddit API approach in a future cycle.
+> Ranked by composite score (Audience × Purchase Intent × Content Gap × Quiz/Lead Magnet Potential, each 1-5). Research conducted across Reddit (r/computervision, r/MachineLearning, r/deeplearning, r/robotics, r/datascience, r/opencv), arXiv/Hugging Face releases, competitor sites (Roboflow, Ultralytics, Viso.ai, Encord, Voxel51), edge-hardware and automotive trade press, and FDA/radiology coverage from the last 30 days (Nov 23 – Dec 23, 2026). Cross-checked against this file's prior runs (2026-06-29 through 2026-12-16) — all eight ideas below are new; see "Previously covered" for the full no-repeat list. Reddit access via WebSearch again returned only undated third-party mirror snapshots rather than confirmed date-stamped threads — now a sixth consecutive run with that limitation.
 
 ---
 
-### 1. 🏆 Open-Source Caught Up to Frontier AI on Text. On Vision, It's Still Getting Lapped.
+### 1. 🏆 AI Agents Just Tied Human Experts at Building Computer Vision Systems. Read Why Before You Panic or Gloat.
 
-**Angle:** Roboflow's live Vision Evals leaderboard (updated as recently as Dec 14, 2026) shows Gemini 4 Carbon leading at 89.4% averaged across five vision tasks, with the best open-weight model, Qwen3.8 27B, at 69.5% — a ~20-point gap. On the dedicated object-detection leaderboard the spread is similar: the best open-weight model sits around 43-46% mAP@50 against a ~78% leader. The "open source has basically caught up with frontier models" narrative that's conventional wisdom for text LLMs this year simply does not hold for vision tasks — and almost nobody buying a VLM-based vision stack in 2026 has checked whether their use case falls on the text side of that story or the vision side. This is a different dynamic from last week's "benchmark-maker grades its own homework" piece (Ultralytics/UL37) — this is a neutral, third-party leaderboard (Roboflow didn't build the models being compared) surfacing a real, durable capability gap that has direct build-vs-buy consequences.
+**Angle:** AutoCV-Bench (MBZUAI + partners, posted to arXiv/Hugging Face Dec 17, 2026) gives frontier-model agents 46 application-level CV problems across six domains, each with a human expert's reference solution and a fixed GPU/time budget — testing whether agents can *build* working vision systems, not just predict from images. Agents averaged a score matching the human reference (67.4 mean) and beat a plain coding-agent baseline by 16-22 points; letting an agent plan and hand execution to a coding agent pushed the score to 68.9-69.5 while cutting token cost ~59%. The buried, far more interesting finding: 75% of the agents' *worst* runs still picked the correct specialist model family — meaning "which model to use" is becoming solved, but problem formulation, visual-representation choice, and spatial decomposition (the judgment calls before any model gets called) are exactly where agents still fail. This is a direct, timely hook into the existential question every CV consultancy's prospects are quietly asking in Q4 2026 — "do I still need to hire this out?" — and nobody has written the practitioner-level, non-hype answer yet.
 
-**Source:** playground.roboflow.com/evals and playground.roboflow.com/ranking/object-detection (Roboflow Vision Evals leaderboard, live data, last updated Dec 9–14, 2026).
+**Source:** arXiv 2612.29408 / Hugging Face papers (AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?, MBZUAI-Oryx, posted Dec 17, 2026); project page mbzuai-oryx.github.io/autocv-bench; GitHub mbzuai-oryx/autocv-bench.
 
 | Score | Rating |
 |-------|--------|
@@ -20,33 +20,33 @@
 | Quiz/Lead Magnet | ⭐⭐⭐⭐ |
 | **Composite** | **19/20** |
 
-**Recommended Format:** Blog post ("The Open-Source Vision Gap Nobody's Pricing In") + "Open-Weight or Frontier VLM: Which One Actually Fits Your Vision Stack" diagnostic quiz (strong consulting lead-gen angle)
+**Recommended Format:** Blog post ("What AI Agents Actually Can't Do Yet in Computer Vision — The AutoCV-Bench Autopsy") + "Could an Agent Have Built Your Vision Pipeline?" diagnostic quiz (strong consulting lead-gen angle)
 
 ---
 
-### 2. A 4B Open Model Just Beat a Frontier Model — But Only at One Very Specific Thing
+### 2. Radiology Just Had Its Busiest FDA Month of the Year. Nobody's Written the Engineering Checklist for Riding That Wave.
 
-**Angle:** Ai2 released Molmo 3 on Dec 3, 2026 — open-weight 4B/8B vision-language models built specifically for 3D spatial reasoning: depth-from-a-point, surface normals, multi-view point matching, 3D bounding boxes, and segmentation masks without a separate segmentation model. On Ai2's own Depth-Eval, the 8B model scores 83.0 versus 62.0 for Gemini 4 Argon — a narrow open model beating a much larger frontier model, but only on the exact spatial task it was purpose-built for. Read against opportunity #1 above, this is the other half of the story: "open is behind on vision" is true in aggregate, but a small, task-specialized open model can leapfrog a generalist frontier model on a narrow spatial-reasoning slice — which is exactly the kind of nuance a robotics or 3D-perception team needs before picking a backbone, and exactly the kind of nuance vendor press releases don't explain.
+**Angle:** December 2026 saw a cluster of fresh FDA 510(k) clearances for imaging AI: a2z Radiology AI's dual head-CT and chest-CT triage platforms cleared Dec 15 (flagging pleural effusion, pneumothorax, pneumomediastinum, pericardial effusion), and Qure.ai's qCT Lung and qCT CAC products cleared and unveiled at RSNA 2026, pushing the company's total FDA-cleared findings past 40. Trade coverage frames each clearance as a standalone win; none translates the pattern into what it actually takes, at the engineering level, to get a narrow triage model through 510(k) — versus the much larger lift of a de novo diagnostic claim. That gap is exactly where NeuronVoxel's FDA-pathway expertise is differentiated and underused.
 
-**Source:** allenai.org/molmo (Molmo 3 release, Dec 3, 2026); coverage via Unite.AI, Let's Data Science, Crypto Briefing (self-reported Depth-Eval benchmark, unverified against independent third-party eval).
+**Source:** Diagnostic Imaging (a2z Radiology AI chest/head CT clearance, Dec 15, 2026); Radiology Business (Qure.ai qCT Lung/qCT CAC clearances, RSNA 2026 coverage).
 
 | Score | Rating |
 |-------|--------|
 | Audience Size | ⭐⭐⭐ |
 | Purchase Intent | ⭐⭐⭐⭐ |
-| Content Gap | ⭐⭐⭐⭐⭐ |
-| Quiz/Lead Magnet | ⭐⭐ |
+| Content Gap | ⭐⭐⭐⭐ |
+| Quiz/Lead Magnet | ⭐⭐⭐ |
 | **Composite** | **14/20** |
 
-**Recommended Format:** Technical explainer blog post for robotics/3D-perception teams choosing between a generalist VLM and a specialized spatial model
+**Recommended Format:** Blog post ("510(k) vs. De Novo: The CV Engineering Checklist Behind December's Radiology AI Clearance Wave") + "Is Your Imaging Model 510(k)-Ready?" lead-gen quiz
 
 ---
 
-### 3. MLLMs Can Point at the Right Object. They Still Can't Draw Its Edges.
+### 3. One Chip Can Now Watch 64 Camera Feeds at Once. Your Deployment Math Just Changed.
 
-**Angle:** A Dec 13, 2026 revision of the SaliLLM paper ("Is It Time for the Renaissance of Salient Object Detection in the Era of MLLMs?") introduces a 20,932-image, 32,040-entity benchmark and finds that multimodal LLMs now localize salient objects well but still show "incomplete spatial closure" — they can't reliably produce clean, precise segmentation masks the way dedicated segmentation models can. As more teams replace standalone segmentation models with general-purpose MLLMs for speed and flexibility, this is the exact failure mode that won't show up in a demo but will show up the moment someone needs a pixel-accurate mask for a downstream measurement, crop, or safety boundary.
+**Angle:** Axelera AI announced Dec 9, 2026 that AI-Blox is building a new edge-hardware product family on its Metis AI Processing Unit, with each chip handling up to 64 concurrent video streams. Coverage treats this as a hardware spec bump; nobody has worked through the actual deployment-economics consequence — a jump in streams-per-chip changes the camera-to-compute ratio, failure-domain size (one chip failing now takes out 64 feeds instead of 4-8), and total-cost-of-ownership math for any multi-camera retail, warehouse, or manufacturing rollout. Distinct from prior edge-chip pieces (Hailo memory-bound benchmarks, Nemotron's hidden vision-encoder footprint), which were about raw inference capability, not stream density and blast radius.
 
-**Source:** arXiv 2607.29222, "Is It Time for the Renaissance of Salient Object Detection in the Era of MLLMs?" (revised Dec 13, 2026).
+**Source:** Axelera AI / AI-Blox announcement, Dec 9, 2026 (Futurum Group coverage).
 
 | Score | Rating |
 |-------|--------|
@@ -56,97 +56,97 @@
 | Quiz/Lead Magnet | ⭐⭐ |
 | **Composite** | **13/20** |
 
-**Recommended Format:** Short technical explainer blog post ("Your MLLM Can Find It. Can It Outline It?") for teams evaluating MLLM-based segmentation replacements
+**Recommended Format:** Technical blog post on multi-camera edge deployment economics (streams-per-chip, failure-domain sizing, TCO) for retail/industrial engineering leads
 
 ---
 
-### 4. Five Robotics Companies Just Adopted the Same Safety Brain. What Does That Mean for Their Cameras?
+### 4. Reddit Keeps Asking "What Papers Do I Read to Actually Understand RF-DETR?" — and Nobody's Answered It Yet
 
-**Angle:** At GTC Berlin (Dec 5, 2026), NVIDIA announced that Agile Robots, Agility, Dexory, FORT Robotics, and KION are integrating NVIDIA Halos — a shared safety architecture — into their warehouse robot platforms. Nearly all coverage frames this as a chip/platform story. None of it addresses the perception-layer consequence: a functional-safety architecture imposes real requirements on camera reliability, sensor redundancy, and failure-mode detection that most CV teams building the vision stack for a safety-rated robot have never had to design for before. This is a fresh, engineering-level angle distinct from the EU AI Act compliance piece covered three weeks ago — that was regulatory; this is architectural.
+**Angle:** Current r/computervision discussion includes a direct, unanswered request for a reading path to understand RF-DETR's architecture (deformable attention, NMS-free design, its relationship to DETR/Deformable DETR lineage) — distinct from last week's RF-DETR-vs-YOLO deployment-tradeoff piece, which assumed the reader already understood the model. This is a pure content-gap signal: a demand for an accessible technical explainer that connects the dots between the original DETR papers and RF-DETR's specific design choices, aimed at engineers evaluating whether to adopt it, not just benchmark it.
 
-**Source:** NVIDIA Isaac platform release materials, GTC Berlin (Dec 5, 2026); GCN coverage of Isaac robotics platform expansion.
-
-| Score | Rating |
-|-------|--------|
-| Audience Size | ⭐⭐⭐ |
-| Purchase Intent | ⭐⭐⭐⭐ |
-| Content Gap | ⭐⭐⭐⭐ |
-| Quiz/Lead Magnet | ⭐⭐ |
-| **Composite** | **13/20** |
-
-**Recommended Format:** Technical explainer blog post for robotics/perception teams on what a shared safety architecture requires from the vision stack
-
----
-
-### 5. One Model Can Now Generate Your Training Image and Grade It. That's Not as Convenient as It Sounds.
-
-**Angle:** Meta published Fuxi (Dec 2, 2026) under Apache-2.0 — a single network that does text-to-image generation, image editing, and visual understanding together, rather than as separate pipelines. For CV teams running synthetic-data generation and QA as two distinct steps (generate with one model, validate with another, independent model), a single model that does both raises an obvious, underexamined risk: if the same network that generated your synthetic image is also the one judging whether it looks real, you've collapsed your check-and-balance into one set of weights' blind spots. Nobody's written the practitioner-level caution piece on this yet.
-
-**Source:** Meta Fuxi release, Apache-2.0 (Dec 2, 2026); trade coverage via AI model release roundups (Dec 2026).
+**Source:** r/computervision (recurring practitioner question on RF-DETR background papers, via search snapshot).
 
 | Score | Rating |
 |-------|--------|
-| Audience Size | ⭐⭐⭐ |
+| Audience Size | ⭐⭐⭐⭐ |
 | Purchase Intent | ⭐⭐⭐ |
+| Content Gap | ⭐⭐⭐⭐ |
+| Quiz/Lead Magnet | ⭐⭐ |
+| **Composite** | **13/20** |
+
+**Recommended Format:** Technical explainer/guide blog post ("RF-DETR, Actually Explained: The Papers and Ideas Behind It") aimed at engineers evaluating adoption
+
+---
+
+### 5. Ultralytics Just Quietly Turned Its Annotation Model Into a Segmentation and OBB Tool Too
+
+**Angle:** Ultralytics' December 2026 update expands its VLM1 auto-annotation model beyond plain bounding boxes into segmentation and oriented-bounding-box datasets, using SAM 3.1 to outline each detected object. Prior NeuronVoxel coverage addressed VLM1's cost economics (Nov 25) and the self-benchmarking problem with its own UL37 leaderboard (Dec 9) — this is a genuinely new capability-scope story: teams who dismissed VLM1 as "detection-only" now have a reason to re-evaluate it for segmentation/OBB pipelines, and nobody has independently tested whether SAM-generated masks on top of VLM1 detections actually hold up against a dedicated segmentation model.
+
+**Source:** Ultralytics blog, VLM1 product update (December 2026, SAM 3.1 integration for segmentation/OBB).
+
+| Score | Rating |
+|-------|--------|
+| Audience Size | ⭐⭐⭐ |
+| Purchase Intent | ⭐⭐⭐⭐ |
+| Content Gap | ⭐⭐⭐ |
+| Quiz/Lead Magnet | ⭐⭐ |
+| **Composite** | **12/20** |
+
+**Recommended Format:** Short technical explainer blog post on VLM1's segmentation/OBB expansion, independently stress-tested against a dedicated segmentation model
+
+---
+
+### 6. The CV Job Market Isn't Shrinking — It's Collapsing Into a Handful of Employers
+
+**Angle:** A Dec 4, 2026 job-market snapshot counted just 55 open "computer vision engineer" postings across 29 employers, with a single company (Apple) accounting for 22% of them. That's a concentration story, not a shrinkage story, and it's a materially different angle from NeuronVoxel's earlier "Perception Engineer career roadmap" piece (title-shift framing) — this is about what it means for a mid-career CV engineer, or a hiring manager, when the visible job market is this thin and this lopsided: is it a data artifact of one tracker, a sign that most CV hiring now happens inside bigger ML/robotics postings instead of under a dedicated title, or a real contraction.
+
+**Source:** Job-posting tracker snapshot cited in 2026 CV-career coverage (dated Dec 4, 2026; Apple accounting for 22% of 55 tracked postings across 29 employers).
+
+| Score | Rating |
+|-------|--------|
+| Audience Size | ⭐⭐⭐⭐ |
+| Purchase Intent | ⭐⭐ |
 | Content Gap | ⭐⭐⭐⭐ |
 | Quiz/Lead Magnet | ⭐⭐ |
 | **Composite** | **12/20** |
 
-**Recommended Format:** Short technical commentary blog post ("Don't Let Your Generator Grade Its Own Homework") for synthetic-data pipeline owners
+**Recommended Format:** Blog post/career commentary ("The CV Job Market Isn't Shrinking, It's Consolidating — Here's What That Means for You") for engineers and hiring managers
 
 ---
 
-### 6. ABB Is Now Commissioning Robots in a Simulator Before They Touch the Floor — Can Your Vision Stack Keep Up?
+### 7. A Fresh $12.4M Says Vertical CV QC Tools Are Still Fundable — But Should You Build One or Buy One?
 
-**Angle:** ABB Robotics is integrating NVIDIA Omniverse libraries with RobotStudio HyperReality to simulate and virtually commission robotic systems before physical installation (announced alongside NVIDIA's December 2026 Isaac platform expansion). This is a genuine shift from "simulate for training data" to "simulate the entire commissioning process" — but virtual commissioning is only as good as the vision model's sim-to-real transfer, and nobody covering this digital-twin trend is addressing the perception-specific gap between a commissioned-in-sim camera pipeline and the lighting, occlusion, and sensor-noise reality of the actual floor.
+**Angle:** Tristar AI raised $12.4M (reported Nov 12, 2026) specifically to build quality-control vision tools for manufacturers — one of several narrow, vertical-specific CV funding rounds in H2 2026 (alongside SE3's defense-drone perception raise and Living Optics' hyperspectral round). The pattern is clear: VCs keep funding narrow, single-vertical QC/perception tools rather than horizontal platforms, which is a direct signal to manufacturing engineering leads that "build vs. buy a narrow vertical SaaS vs. commission a custom pipeline" is a live, three-way decision right now — and no neutral source is walking through that tradeoff without a funding or product pitch attached.
 
-**Source:** NVIDIA Isaac platform release materials, GTC Berlin (Dec 5, 2026); ABB Robotics/RobotStudio HyperReality integration coverage.
+**Source:** SiliconANGLE (Tristar AI $12.4M early-stage raise, Nov 12, 2026); machine-vision funding tracker (SE3, Living Optics, Polysense, Luxonis 2026 rounds for cross-reference).
 
 | Score | Rating |
 |-------|--------|
 | Audience Size | ⭐⭐ |
 | Purchase Intent | ⭐⭐⭐⭐ |
-| Content Gap | ⭐⭐⭐⭐ |
-| Quiz/Lead Magnet | ⭐⭐ |
-| **Composite** | **12/20** |
-
-**Recommended Format:** Case-study-style blog post aimed at manufacturing/robotics engineering leads evaluating digital-twin commissioning
-
----
-
-### 7. Everyone's Swapping YOLO for RF-DETR. Nobody's Checked If Their Edge Box Agrees.
-
-**Angle:** As RF-DETR (Roboflow's transformer-based detector) displaces YOLO in more production pipelines through late 2026, independent comparisons (Exxact, Roboflow's own "RF-DETR vs. Alternatives") are now openly documenting the tradeoffs: RF-DETR trains more slowly, needs more memory during training, and loses its edge on genuinely CPU-only or compute-starved hardware, where a lightweight CNN like YOLO still wins. That's a direct, practical migration-cost story for any team mid-swap from a YOLO-based pipeline to a transformer detector on constrained edge hardware — a narrower, more deployment-specific version of the "open-vocabulary isn't a drop-in upgrade" piece covered in an earlier run.
-
-**Source:** Exxact Corp, "RF-DETR vs. YOLO: Transformers in Computer Vision"; Roboflow blog, "RF-DETR vs. Alternatives."
-
-| Score | Rating |
-|-------|--------|
-| Audience Size | ⭐⭐⭐ |
-| Purchase Intent | ⭐⭐⭐⭐ |
 | Content Gap | ⭐⭐⭐ |
-| Quiz/Lead Magnet | ⭐⭐ |
+| Quiz/Lead Magnet | ⭐⭐⭐ |
 | **Composite** | **12/20** |
 
-**Recommended Format:** Practitioner guide (blog post) on RF-DETR vs. YOLO edge-deployment tradeoffs, framed around real hardware constraints
+**Recommended Format:** Blog post + "Build, Buy, or Commission? A Manufacturing QC Vision Decision Guide" diagnostic quiz
 
 ---
 
-### 8. Roboflow Just Removed a Step Between "It Works in the Notebook" and "It Works on the Camera" — But Not the Steps That Actually Matter
+### 8. A Driverless Truck Just Ran a Real Route With No Human in the Cab. The Perception Bar That Clears Is the Real Story.
 
-**Angle:** Roboflow's December 2026 changelog adds the ability to test a trained model directly against a live camera stream in Cloud Streaming, with no Workflow required first. It's a real friction reduction for early validation — but it collapses exactly one of the many steps between a demo-ready model and a production-ready pipeline (the ones further down, like calibration drift, multi-camera sync, and failure alerting, are untouched). Worth a short, honest piece distinguishing "faster to test" from "faster to deploy," since the two get conflated in how features like this get marketed.
+**Angle:** Kodiak ran a Class 8 autonomous freight route between an IKEA distribution center and retail facility on Dec 5, 2026, with no human safety operator in the cab — a genuine autonomy-tier milestone, not a demo. Coverage treats it as a logistics/business story; the perception-engineering angle nobody's covering is what reliability bar a camera/lidar/radar fusion stack has to clear before a company is willing to remove the human fallback entirely — a concrete, numbers-driven framing distinct from NeuronVoxel's earlier general robotics-safety-architecture piece (NVIDIA Isaac Halos).
 
-**Source:** Roboflow changelog, December 2026 (docs.roboflow.com/changelog).
+**Source:** AutoConnectedCar.com, autonomous/self-driving vehicle news roundup (Kodiak Class 8 driverless run, Dec 5, 2026).
 
 | Score | Rating |
 |-------|--------|
 | Audience Size | ⭐⭐⭐ |
 | Purchase Intent | ⭐⭐⭐ |
 | Content Gap | ⭐⭐⭐ |
-| Quiz/Lead Magnet | ⭐⭐ |
-| **Composite** | **11/20** |
+| Quiz/Lead Magnet | ⭐ |
+| **Composite** | **10/20** |
 
-**Recommended Format:** Short blog post/commentary distinguishing "fast to test" from "fast to deploy," aimed at teams scoping production timelines
+**Recommended Format:** Short commentary blog post on the perception-reliability bar for removing human fallback in autonomous freight
 
 ---
 
@@ -154,10 +154,10 @@
 
 | Competitor | What They Do Well | What They Miss |
 |---|---|---|
-| **Roboflow** | Maintains the most useful neutral VLM/vision leaderboard in the space (Vision Evals); shipped real friction-reducing features (Cloud Streaming live test) | Hasn't written the plain-language "open source is NOT catching up on vision" story its own leaderboard proves every week |
-| **Ultralytics** | Fast model-shipping cadence (YOLO27 preliminary numbers, VLM launch) | Still no neutral third-party scrutiny of its own benchmark claims |
-| **NVIDIA** | Driving real robotics-safety and digital-twin adoption (Isaac Halos, Omniverse/RobotStudio) at the platform level | Zero engineering-level translation of what a shared safety architecture demands from the perception/vision layer specifically |
-| **NeuronVoxel (Opportunity)** | Deployed-systems credibility to call the open-vs-closed vision gap accurately, and to speak to real safety/commissioning-grade vision work | Untapped: a vendor-neutral "open-weight or frontier VLM" diagnostic quiz; a recurring "benchmark literacy" franchise distinguishing task-specific wins from general capability |
+| **Ultralytics** | Fast capability expansion (VLM1 now does segmentation/OBB via SAM 3.1), continued shipping cadence | No independent stress-test of SAM-generated masks on top of VLM1 detections; still no neutral scrutiny of its own benchmark claims |
+| **Roboflow** | Maintains the most useful neutral vision leaderboards and changelog transparency | Quiet in December relative to prior months; hasn't touched the "agents building CV systems" story at all |
+| **Viso.ai** | Riding real Viso Now adoption momentum (no-code vision app building) | No independent technical teardown of where natural-language-built vision apps break down in production |
+| **NeuronVoxel (Opportunity)** | Positioned to give the honest, non-hype answer to "will an AI agent replace my CV engineer/consultant" using AutoCV-Bench's own failure data; deployed-systems credibility on FDA pathway engineering | Untapped: "Could an Agent Have Built Your Vision Pipeline?" diagnostic quiz; a recurring "judgment vs. tooling" franchise distinguishing what agents have commoditized from what they haven't |
 
 ---
 
@@ -250,6 +250,17 @@
 71. Everyone's Swapping YOLO for RF-DETR. Nobody's Checked If Their Edge Box Agrees.
 72. Roboflow Just Removed a Step Between "It Works in the Notebook" and "It Works on the Camera" (Cloud Streaming live camera test)
 
+*From the 2026-12-23 run:*
+
+73. AI Agents Just Tied Human Experts at Building Computer Vision Systems. Read Why Before You Panic or Gloat. (AutoCV-Bench)
+74. Radiology Just Had Its Busiest FDA Month of the Year — the 510(k)-vs-De-Novo Engineering Checklist (a2z Radiology AI / Qure.ai clearances)
+75. One Chip Can Now Watch 64 Camera Feeds at Once. Your Deployment Math Just Changed. (Axelera Metis / AI-Blox)
+76. Reddit Keeps Asking "What Papers Do I Read to Understand RF-DETR?" — and Nobody's Answered It Yet
+77. Ultralytics Just Quietly Turned Its Annotation Model Into a Segmentation and OBB Tool Too (VLM1 + SAM 3.1)
+78. The CV Job Market Isn't Shrinking — It's Collapsing Into a Handful of Employers
+79. A Fresh $12.4M Says Vertical CV QC Tools Are Still Fundable — But Should You Build One or Buy One? (Tristar AI)
+80. A Driverless Truck Just Ran a Real Route With No Human in the Cab. The Perception Bar That Clears Is the Real Story. (Kodiak)
+
 ---
 
-*Research conducted: 2026-12-16 | Sources: Reddit (r/computervision, r/MachineLearning, r/deeplearning, r/robotics, r/datascience, r/opencv — undated mirror snapshots only, fifth consecutive run with this access limitation), Roboflow (Vision Evals live leaderboard, object-detection leaderboard, RF-DETR comparison posts, December 2026 changelog), Ai2 (Molmo 3 release, Dec 3, 2026), arXiv (SaliLLM 2607.29222, revised Dec 13, 2026), NVIDIA (Isaac Halos safety architecture, GTC Berlin Dec 5, 2026; Omniverse/RobotStudio HyperReality), Meta (Fuxi release, Dec 2, 2026), Exxact Corp (RF-DETR vs. YOLO edge-deployment comparison)*
+*Research conducted: 2026-12-23 | Sources: Reddit (r/computervision, r/MachineLearning, r/deeplearning, r/robotics, r/datascience, r/opencv — undated mirror snapshots only, sixth consecutive run with this access limitation), arXiv/Hugging Face (AutoCV-Bench 2612.29408, MBZUAI-Oryx, Dec 17 2026), Ultralytics (VLM1 segmentation/OBB update, December 2026), Axelera AI/Futurum Group (AI-Blox Metis 64-stream announcement, Dec 9 2026), Diagnostic Imaging and Radiology Business (FDA clearances, Dec 2026 / RSNA 2026), AutoConnectedCar.com (Kodiak driverless Class 8 run, Dec 5 2026), SiliconANGLE and machine-vision funding trackers (Tristar AI $12.4M raise, Nov 12 2026; SE3, Living Optics, Polysense, Luxonis cross-reference), job-posting market snapshot (Dec 4 2026)*

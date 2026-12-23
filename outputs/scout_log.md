@@ -263,3 +263,37 @@ Weekly content cycle re-run. Rewrote `content-ideas.md` with 8 fresh opportuniti
 2026-12-16
 
 SCOUT COMPLETE 2026-12-16
+
+---
+
+## Run 10 — 2026-12-23
+
+### Mission Summary
+Weekly content cycle re-run. Rewrote `content-ideas.md` with 8 fresh opportunities (none repeating prior weeks' 72-item list), researched across Reddit (r/computervision, r/MachineLearning, r/deeplearning, r/robotics, r/datascience, r/opencv), arXiv/Hugging Face releases, Ultralytics/Axelera/Viso.ai/Encord/Voxel51, FDA/radiology trade press, and automotive/manufacturing funding news from the last 30 days. Produced the week's LinkedIn post based on the #1 opportunity.
+
+### Deliverables
+- [content-ideas.md](../outputs/content-ideas.md) — rewritten, dated 2026-12-23, with an expanded "Previously covered" list (80 entries)
+- [linkedin/2026-12-23.md](../outputs/linkedin/2026-12-23.md) — LinkedIn post on AutoCV-Bench (AI agents matching human CV experts at building vision systems, and what the failure analysis actually shows), linking to services.html
+
+### Key Findings
+1. **AutoCV-Bench (MBZUAI-Oryx, arXiv 2612.29408, Dec 17, 2026)** is this week's sharpest find — frontier-model agents given 46 real CV problems with human-expert reference solutions averaged a score matching the human reference (67.4) and beat a coding-agent-only baseline by 16-22 points. The underreported nuance: 75% of the agents' worst runs still picked the *correct* specialist model family — they failed on problem formulation, visual-representation choice, and spatial decomposition, not model selection. Directly relevant to the "will AI agents replace CV consultancies" question prospects are quietly asking.
+2. **December 2026 produced a cluster of radiology AI FDA clearances** (a2z Radiology AI dual head/chest CT triage, Dec 15; Qure.ai qCT Lung/CAC at RSNA 2026) — all covered as standalone wins, none translated into the 510(k)-vs-de-novo engineering checklist that would help a team ride the same wave.
+3. **Axelera AI/AI-Blox announced a Metis-based chip handling 64 concurrent video streams (Dec 9, 2026)** — an underexamined deployment-economics story (camera-to-compute ratio, failure-domain size, TCO) distinct from prior raw-inference-capability edge chip pieces.
+4. **Reddit shows a live, unanswered demand signal**: a direct request for a reading path to understand RF-DETR's architecture, separate from last week's RF-DETR-vs-YOLO deployment-tradeoff coverage.
+5. **Ultralytics quietly expanded VLM1 beyond detection into segmentation and oriented-bounding-box annotation via SAM 3.1 (December 2026)** — a genuine capability-scope story distinct from the cost-economics and self-benchmarking angles already covered in prior runs.
+6. **A Dec 4, 2026 job-market snapshot shows the CV engineer job market thin and concentrated** (55 postings across 29 employers, Apple alone at 22%) — a consolidation story, not the career-roadmap/title-shift angle covered earlier.
+7. **Narrow, vertical CV funding kept flowing in H2 2026** (Tristar AI $12.4M for manufacturing QC, Nov 12; SE3, Living Optics, Polysense, Luxonis rounds) — a live build-vs-buy-vs-commission signal for manufacturing engineering leads.
+8. **Kodiak ran a Class 8 freight route with no human safety operator (Dec 5, 2026)** — a genuine autonomy-tier milestone covered as logistics news, with the perception-reliability-bar engineering angle untouched.
+9. **Reddit access remains unverifiable via WebSearch** — only undated third-party mirrors returned again this week, now a sixth consecutive run with this limitation; still worth a dedicated Reddit API/search approach in a future run.
+
+### Sources Searched
+- Reddit: r/computervision, r/MachineLearning, r/deeplearning, r/robotics, r/datascience, r/opencv (undated mirror snapshots only — see Key Finding 9)
+- Research: arXiv/Hugging Face (AutoCV-Bench 2612.29408, Dec 17 2026)
+- Industry: Ultralytics blog (VLM1 segmentation/OBB update), Axelera AI/Futurum Group (AI-Blox Metis announcement, Dec 9 2026), Viso.ai, Encord, Voxel51 (checked for December activity; none found)
+- Trade press: Diagnostic Imaging, Radiology Business (FDA clearances, RSNA 2026), SiliconANGLE and machine-vision funding trackers (Tristar AI, SE3, Living Optics, Polysense, Luxonis), AutoConnectedCar.com (Kodiak driverless run, Dec 5 2026)
+- Career/market data: job-posting tracker snapshot (Dec 4 2026)
+
+### Timestamp
+2026-12-23
+
+SCOUT COMPLETE 2026-12-23

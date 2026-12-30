@@ -297,3 +297,34 @@ Weekly content cycle re-run. Rewrote `content-ideas.md` with 8 fresh opportuniti
 2026-12-23
 
 SCOUT COMPLETE 2026-12-23
+
+---
+
+### Mission Summary
+Weekly content cycle re-run. Rewrote `content-ideas.md` with 8 fresh opportunities (none repeating prior weeks' 80-item list), researched across Reddit (r/computervision, r/MachineLearning, r/deeplearning, r/robotics, r/datascience, r/opencv), frontier/open-weight model releases (Anthropic Claude Opus 5.6/Sonnet 5.6, Alibaba Qwen4-35B-A3B), the Roboflow Vision Evals leaderboard, CES 2027 pre-show coverage, robotics-data funding news, and automotive/AV trade press from the last 30 days. Produced the week's LinkedIn post based on the #1 opportunity.
+
+### Deliverables
+- [content-ideas.md](../outputs/content-ideas.md) — rewritten, dated 2026-12-30, with an expanded "Previously covered" list (88 entries)
+- [linkedin/2026-12-30.md](../outputs/linkedin/2026-12-30.md) — LinkedIn post on Claude Opus 5.6's vision/spatial-reasoning jump and what it changes about the "custom CV model vs. frontier VLM" decision, linking to services.html
+
+### Key Findings
+1. **Claude Opus 5.6 / Sonnet 5.6 (Anthropic, Dec 21, 2026)** is this week's sharpest find — independent coverage and the Roboflow Vision Evals leaderboard both point to the largest vision/spatial-reasoning jump seen from a general-purpose frontier model this year, with Opus 5.6 reportedly topping the leaderboard at 80.1% within days of release. Directly feeds the "build vs. buy a CV model" question prospects are forming after last week's AutoCV-Bench post, and nobody has written the honest task-by-task breakdown of where a frontier VLM is now "good enough" vs. where a specialist model still wins.
+2. **A live r/computervision thread on overlapping-instance annotation** (touching objects fusing into one polygon, boxes wrongly NMS-suppressed) is a concrete, recurring practitioner pain point with real technical answers (CenterPoly depth-ordering, MultiStar overlap-aware segmentation) that have never been translated into a practitioner guide.
+3. **CES 2027 (Jan 6-9) is shaping up around perception hardware** — RoboSense's new Space Camera for robot-learning data collection and e-con Systems' Jetson Thor-based 16-camera Darsi Ultra platform are the clearest confirmed items — an opportunity for a vendor-neutral "what to actually check" piece ahead of the show.
+4. **Tesla expanded its Austin Robotaxi geofence 56% (Dec 2, 2026) with highway operations "coming soon"** on its camera-only stack, against GM's public criticism of skipping radar/lidar — an underexamined perception-engineering angle about what changes at highway speed vs. city streets, distinct from the Kodiak driverless-cab piece covered last week.
+5. **Mecka raised a $126M Series C (Dec 8, 2026), its third round of 2026**, to scale teleoperated robot-perception training data — a live build-vs-buy signal for robotics/perception teams distinct from the Tristar AI manufacturing-QC funding angle covered last week.
+6. **Alibaba open-sourced Qwen4-35B-A3B (Apache 2.0, early Dec 2026)**, a multimodal MoE model with a 1M-token context window — but every piece of coverage found evaluates its text benchmarks only; no independent source has tested its actual vision/video grounding quality.
+7. **A second live r/computervision thread** describes a production multi-object tracker silently losing a tracked person within the same frame — a common, rarely-diagnosed failure mode (association breakdown, confidence flicker, ID-switch cascades) that existing tutorials (including NeuronVoxel's own YOLO26+ByteTrack piece) don't address.
+8. **Manufacturing AI-vision ROI case studies in trade press are wildly inconsistent** (1-month breakeven vs. $500K savings vs. 95-100% accuracy claims) with no independent methodology behind any of them — an opening for a vendor-neutral "what's actually comparable" piece.
+9. **Reddit access remains unverifiable via WebSearch for dated threads** — mostly undated third-party mirrors again this week, now a seventh consecutive run with this limitation, though two specific threads were concrete enough in content to use as genuine signal regardless of exact date.
+
+### Sources Searched
+- Reddit: r/computervision, r/MachineLearning, r/deeplearning, r/robotics, r/datascience, r/opencv (undated mirror snapshots, with two concrete threads used as signal — see Key Findings 2 and 7)
+- Frontier/open models: Anthropic (Claude Opus 5.6/Sonnet 5.6 launch), Roboflow Vision Evals leaderboard, Alibaba Qwen (Qwen4-35B-A3B)
+- Industry: CES 2027 pre-show coverage (RoboSense, e-con Systems, Counterpoint Research), Voxel51/Encord/Labelbox (checked for December activity; nothing new found beyond earlier-month releases)
+- Trade press: Tesla Oracle/Electrek (Austin Robotaxi expansion), InsideEVs/GM Authority (camera-only sensor debate context), CryptoBriefing/The AI Insider/Fortune (Mecka funding), Quality Magazine/Automate.org/Automotive Manufacturing Solutions (manufacturing AI-vision ROI case studies)
+
+### Timestamp
+2026-12-30
+
+SCOUT COMPLETE 2026-12-30
